@@ -31,6 +31,4 @@ As links are defined in multiple files, it is important to follow these instruct
 - `imagewidth` - What the image width is. Should be around 30 for correct sizing. Optional if `hasimage` is `false`
 - `imageheight` - What the image height is. Should be around 30 for correct sizing. Optional if `hasimage` is `false`
 
-4. You should now have your link showing up in the list:
-
-![](images/IMG_0296.jpeg)
+4. You should now have your link showing up in the list!
